@@ -29,12 +29,12 @@ For example, running the program on on 3000 csv rows resulted in the following c
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 :::::::::::::::::::::::|LFs Summary - l_train|:::::::::::::::::::::::::::
 
-*                       j Polarity  Coverage  Overlaps  Conflicts
-* masechet_then_parans  0      [1]  0.001689  0.001609   0.000273
-* perek_then_parans     1      [1]  0.001991  0.001930   0.000165
-* daf_in_parntes        2      [1]  0.006707  0.003422   0.000654
-* no_double_parans      3      [0]  0.000751  0.000298   0.000271
-* no_mishna             4      [0]  0.039798  0.000595   0.000568
+                           j Polarity  Coverage  Overlaps  Conflicts
+* masechet_then_parans     0      [1]  0.001689  0.001609   0.000273
+* perek_then_parans        1      [1]  0.001991  0.001930   0.000165
+* daf_in_parntes           2      [1]  0.006707  0.003422   0.000654
+* no_double_parans         3      [0]  0.000751  0.000298   0.000271
+* no_mishna                4      [0]  0.039798  0.000595   0.000568
 
 overall the functions mostly agree with eachother.
  
