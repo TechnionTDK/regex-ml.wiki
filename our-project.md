@@ -51,7 +51,7 @@ For the training model, we vectorized the text of the train set and then applied
 
 We tested two parameters while training the classifier. One was whether the augmented data added any value to the Classifier. The second was how different amount of labeled data affected the accuracy of the classifier. The big sample was 7000 csv rows, while the small sample was 800 csv rows with TRANSFORMATION FACTOR=6 :
 
-*see table on google docs link*
+https://drive.google.com/open?id=1TnrfUnL-LH6pxdRSqDUupSqDS8i2kRvhhRjssFUrtEE
 
 Our expectations were that increasing the sample size and that adding the augmented data will significantly increase the accuracy of the classifier. We indeed found that augmented data improved the accuracy but to our disappointment, not by much. To our surprise, the sample size did not improve the accuracy by much as well. It is possible that with greater transformation factor the accuracy will improve even more.
 
