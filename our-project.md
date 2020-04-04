@@ -36,8 +36,10 @@ For example, running the program on on 3000 csv rows resulted in the following c
 * coverage_daf_in_parntes: 0.7%
 * coverage_no_double_parans: 0.1%
 * coverage_no_mishna: 4.0%
+
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 :::::::::::::::::::::::|LFs Summary - l_train|:::::::::::::::::::::::::::
+
 *                       j Polarity  Coverage  Overlaps  Conflicts
 * masechet_then_parans  0      [1]  0.001689  0.001609   0.000273
 * perek_then_parans     1      [1]  0.001991  0.001930   0.000165
