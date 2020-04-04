@@ -49,9 +49,13 @@ Training The Classifier
 Using Snorkel tutorials, we trained the classifier several times and compared the resulting classifier performance. The main principle was to take all tagged examples (positive and negatives), split it into 70-30 sets, the large one for training, and the last one for testing. After training the classifier each time, we ran it on the remaining test set and compared to see how accurate it was.
 For the training model, we vectorized the text of the train set and then applied the Logistic Regression linear model (scikit learn).
 
-We tested two parameters while training the classifier. One was whether the augmented data added any value to the Classifier. The second was how different amount of labeled data affected the accuracy of the classifier. 
-Using the augmented data improved the accuracy but not much. However the size increase resulted in significant improvement. It is possible that with greater transformation factor the accuracy will improve even more.
-It is important to mention that both the creation of labeled data and the data augmentation prolonged run time significantly, especially for larger sample size. More testing and a lot of modifications to the variables mentioned above is required in order to get the best result with lower run time.
+We tested two parameters while training the classifier. One was whether the augmented data added any value to the Classifier. The second was how different amount of labeled data affected the accuracy of the classifier. The big sample was 7000 csv rows, while the small sample was 800 csv rows with TRANSFORMATION FACTOR=6 :
+
+*see table on google docs link*
+
+Our expectations were that increasing the sample size and that adding the augmented data will significantly increase the accuracy of the classifier. We indeed found that augmented data improved the accuracy but to our disappointment, not by much. To our surprise, the sample size did not improve the accuracy by much as well. It is possible that with greater transformation factor the accuracy will improve even more.
+
+It is important to mention that both the creation of labeled data and the data augmentation prolonged run time significantly, especially for larger sample size. More testing and a lot of modifications to the variables mentioned above is required in order to get the best result with lower run time. 
 
 **Conclusion**
 
