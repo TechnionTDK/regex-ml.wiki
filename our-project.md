@@ -29,23 +29,23 @@ Therefore, we changed the labeling function into the following functions, which 
 For example, running the program on on 3000 csv rows resulted in the following coverage: 
 
 ::::::::::::::::::::::::::|LFs Coverage|::::::::::::::::::::::::::::::::
-coverage_masechet_then_parans: 0.2%
-coverage_perek_then_parans: 0.2%
-coverage_perek_and_sham: 0.0%
-coverage_mashechet_and_sham: 0.0%
-coverage_daf_in_parntes: 0.7%
-coverage_no_double_parans: 0.1%
-coverage_no_mishna: 4.0%
+* coverage_masechet_then_parans: 0.2%
+* coverage_perek_then_parans: 0.2%
+* coverage_perek_and_sham: 0.0%
+* coverage_mashechet_and_sham: 0.0%
+* coverage_daf_in_parntes: 0.7%
+* coverage_no_double_parans: 0.1%
+* coverage_no_mishna: 4.0%
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 :::::::::::::::::::::::|LFs Summary - l_train|:::::::::::::::::::::::::::
-                      j Polarity  Coverage  Overlaps  Conflicts
-masechet_then_parans  0      [1]  0.001689  0.001609   0.000273
-perek_then_parans     1      [1]  0.001991  0.001930   0.000165
-perek_and_sham        2      [1]  0.000150  0.000022   0.000001
-mashechet_and_sham    3      [1]  0.000275  0.000031   0.000010
-daf_in_parntes        4      [1]  0.006707  0.003422   0.000654
-no_double_parans      5      [0]  0.000751  0.000298   0.000271
-no_mishna             6      [0]  0.039798  0.000595   0.000568
+*                       j Polarity  Coverage  Overlaps  Conflicts
+* masechet_then_parans  0      [1]  0.001689  0.001609   0.000273
+* perek_then_parans     1      [1]  0.001991  0.001930   0.000165
+* perek_and_sham        2      [1]  0.000150  0.000022   0.000001
+* mashechet_and_sham    3      [1]  0.000275  0.000031   0.000010
+* daf_in_parntes        4      [1]  0.006707  0.003422   0.000654
+* no_double_parans      5      [0]  0.000751  0.000298   0.000271
+* no_mishna             6      [0]  0.039798  0.000595   0.000568
 
 As one can see, these functions have a high coverage rate.
  
