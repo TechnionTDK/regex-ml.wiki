@@ -21,25 +21,7 @@ For example, running the program on on 3000 csv rows resulted in the following c
 
 ![](https://github.com/TechnionTDK/regex-ml/blob/master/temps/wiki_coverage_example.png)
 
-
-::::::::::::::::::::::::::|LFs Coverage|::::::::::::::::::::::::::::::::
-* coverage_masechet_then_parans: 0.2%
-* coverage_perek_then_parans: 0.2%
-* coverage_daf_in_parntes: 0.7%
-* coverage_no_double_parans: 0.1%
-* coverage_no_mishna: 4.0%
-
-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-:::::::::::::::::::::::|LFs Summary - l_train|:::::::::::::::::::::::::::
-
-                           j Polarity  Coverage  Overlaps  Conflicts
-* masechet_then_parans     0      [1]  0.001689  0.001609   0.000273
-* perek_then_parans        1      [1]  0.001991  0.001930   0.000165
-* daf_in_parntes           2      [1]  0.006707  0.003422   0.000654
-* no_double_parans         3      [0]  0.000751  0.000298   0.000271
-* no_mishna                4      [0]  0.039798  0.000595   0.000568
-
-overall the functions mostly agree with eachother.
+Snorkel also provides statistics about the extent to which the functions agree or conflict with eachother.
  
 After running the functions, due to using a range of ngram size, some labeled ngrams were included within other ngrams. Meaning if a 3gram was labeled as reference, the 4th-7h nrgrams which included it were probably labeled as such as well. We chose to keep the largest labeled ngram in order to include as much of the reference as possible. We took into consideration that a possible downside to this approach is that the largest ngram may include redundant words.
 
