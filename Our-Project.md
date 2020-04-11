@@ -21,7 +21,7 @@ For example, running the program on on 3000 csv rows resulted in the following c
 
 ![](https://github.com/TechnionTDK/regex-ml/blob/master/temps/wiki_coverage_example.png)
 
-Snorkel also provides statistics about the extent to which the functions agree or conflict with eachother.
+As shown above, Snorkel also provides useful statistics about the extent to which the functions agree or conflict with eachother.
  
 After running the functions, due to using a range of ngram size, some labeled ngrams were included within other ngrams. Meaning if a 3gram was labeled as reference, the 4th-7h nrgrams which included it were probably labeled as such as well. We chose to keep the largest labeled ngram in order to include as much of the reference as possible. We took into consideration that a possible downside to this approach is that the largest ngram may include redundant words.
 
@@ -38,13 +38,13 @@ We tested two parameters while training the classifier. One was whether the augm
 
 ![](https://github.com/TechnionTDK/regex-ml/blob/master/temps/wiki_numerical_results.png)
 
-Our expectations were that increasing the sample size and that adding the augmented data will significantly increase the accuracy of the classifier. We indeed found that augmented data improved the accuracy but to our disappointment, not by much. To our surprise, the sample size did not improve the accuracy by much as well. It is possible that with greater transformation factor the accuracy will improve even more.
+Our expectations were that increasing the sample size and that adding the augmented data will significantly increase the accuracy of the classifier. We indeed found that augmented data improved the accuracy but to our disappointment, not by much. To our surprise, the sample size did not improve the accuracy by much as well. It is possible that with greater transformation factor the accuracy will improve even more. In addition, we suggest checking the classifier accuracy on examples not taken from the same input. Though the training and testing set are disjoint (have no ngrams elements in common), taking them from the same input may have affected the accuracy as well.
 
-It is important to mention that both the creation of labeled data and the data augmentation prolonged run time significantly, especially for larger sample size. More testing and a lot of modifications to the variables mentioned above is required in order to get the best result with lower run time. 
+It is important to mention that both the creation of labeled data and the data augmentation prolonged run time significantly, especially for larger sample size. More testing and modifications to the variables mentioned above is required in order to get the best result with lower run time.
 
 **Conclusion**
 
-In conclusion, this project focused on tagging references to the Babylonian Talmud using machine learning in addition to regular expressions. The working process showed that using unsupervised deep learning methods instead of just regular expressions has improved the results, especially when dealing with Hebrew sources. We believe that with further understanding of existing tools in Deep learning it will be possible to achieve even better and meaningful results. 
+In conclusion, this project tested whether using machine learning can be useful in finding and tagging references. We focused on creating a tagged data set of references (and not references) to the Babylonian Talmud using weakly supervised machine learning methods in addition to regular expressions. The working process showed that the task at hand was much easier than it was using only regular expressions, especially when dealing with Hebrew sources. Most importantly, it resulted in a large tagged data set, which would have been impossible to create manually. As seen above, in order to test the data set, we created a basic classifer using the data set, and checked it on a small test set. The next step is to take the data set this tool creates to train a classifer that will tag any input text.  We believe that with further understanding of existing tools in Deep learning it will be possible to achieve even better and meaningful results. 
 
 ***
 
